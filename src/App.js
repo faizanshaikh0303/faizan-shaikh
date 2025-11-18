@@ -262,13 +262,11 @@ const projects = [
   //   image: "/images/virtual-piano.jpg",
   //   github: "https://github.com/faizanshaikh0303/ExploringDaft"
   // },
-  // {
-  //   title: "Inquisitive",
-  //   description:
-  //     "Interactive piano app using OpenCV and MediaPipe to detect hand gestures via webcam and generate musical notes in real time.",
-  //   image: "/images/virtual-piano.jpg",
-  //   github: "https://github.com/faizannshaikh/virtual-piano"
-  // },
+  {
+    title: "Inquisitive",
+    description: "Collaborative learning platform with quizzes, flashcards, and crosswords",
+    github: "https://github.com/faizanshaikh0303/inquizitive"
+  },
   {
     title: "Concept Map Generation",
     description:
