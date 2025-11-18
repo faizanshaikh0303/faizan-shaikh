@@ -292,9 +292,9 @@ const ProjectSection = () => {
       <div className="project-grid">
         {projects.map((project, index) => (
           <Card key={index} className="project-card">
-            <div className="project-img-container">
-              <Card.Img variant="top" src={project.image} alt={project.title} />
-            </div>
+            // <div className="project-img-container">
+            //   <Card.Img variant="top" src={project.image} alt={project.title} />
+            // </div>
             <Card.Body>
               <Card.Title>{project.title}</Card.Title>
               <Card.Text>{project.description}</Card.Text>
