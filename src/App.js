@@ -227,18 +227,18 @@ function App() {
 
   
 const projects = [
-  // {
-  //   title: "Traffic Sign Detection using YOLOv5",
-  //   description:
-  //     "Deep learning-based system trained on the LISA dataset to detect and classify traffic signs with optimized NMS and augmented data handling occlusions.",
-  //   image: "/images/traffic-signs.jpg",
-  //   github: "https://github.com/faizannshaikh/traffic-sign-detection"
-  // },
+  {
+    title: "Multi-Tier RAG Pipeline",
+    description:
+      "Engineered a hybrid dense–sparse retrieval system using BM25, FAISS, and MS-MARCO-MiniLM-L-6-v2 cross-encoder reranking",
+    // image: "/images/traffic-signs.jpg",
+    github: "https://github.com/faizanshaikh0303/Improving-Passage-Retrieval-in-Multi-turn-RAG"
+  },
   {
     title: "Optimizing Sudoku Solver",
     description:
       "Implemented a Sudoku Solver that uses different hand-solving strategies to reduce solving time",
-    image: "/images/learning-recommender.jpg",
+    // image: "/images/learning-recommender.jpg",
     github: "https://github.com/faizanshaikh0303/Optimizing-Sudoku-Solving"
   },
   // {
@@ -252,16 +252,16 @@ const projects = [
     title: "Virtual Piano with Hand Tracking",
     description:
       "Interactive piano app using OpenCV and MediaPipe to detect hand gestures via webcam and generate musical notes in real time.",
-    image: "/images/virtual-piano.jpg",
+    // image: "/images/virtual-piano.jpg",
     github: "https://github.com/faizanshaikh0303/Piano"
   },
-  {
-    title: "Exploring Daft",
-    description:
-      "Comparing Daft for data processing in large datasets with other traditional frameworks like pandas",
-    image: "/images/virtual-piano.jpg",
-    github: "https://github.com/faizanshaikh0303/ExploringDaft"
-  },
+  // {
+  //   title: "Exploring Daft",
+  //   description:
+  //     "Comparing Daft for data processing in large datasets with other traditional frameworks like pandas",
+  //   image: "/images/virtual-piano.jpg",
+  //   github: "https://github.com/faizanshaikh0303/ExploringDaft"
+  // },
   // {
   //   title: "Inquisitive",
   //   description:
